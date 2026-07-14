@@ -1,0 +1,113 @@
+# Kuiz Pendidikan Islam Tingkatan 2: Rukhsah Anugerah Allah
+
+Selamat datang ke kuiz interaktif mengenai Rukhsah! Sila jawab soalan-soalan di bawah untuk menguji kefahaman anda.
+
+---
+
+### 1. Apakah maksud 'Rukhsah' dari segi bahasa?
+<details>
+  <summary>Klik untuk lihat jawapan</summary>
+  
+  **Jawapan:** Kemudahan atau kelonggaran.
+  
+  *Penjelasan:* Dari segi istilah, rukhsah ialah kelonggaran hukum yang diberikan oleh Allah SWT kepada hamba-Nya dalam keadaan tertentu.
+</details>
+
+### 2. Antara berikut, manakah solat yang **BOLEH** diqasarkan?
+A. Subuh  
+B. Maghrib  
+C. Isyak  
+D. Semua di atas  
+<details>
+  <summary>Klik untuk lihat jawapan</summary>
+  
+  **Jawapan:** C. Isyak
+  
+  *Penjelasan:* Hanya solat yang mempunyai 4 rakaat sahaja boleh diqasarkan (Zohor, Asar, dan Isyak).
+</details>
+
+### 3. Berapakah jarak minimum perjalanan (dalam kilometer) yang membolehkan seseorang musafir melakukan solat jamak dan qasar?
+<details>
+  <summary>Klik untuk lihat jawapan</summary>
+  
+  **Jawapan:** 81 Kilometer atau 2 Marhalah.
+</details>
+
+### 4. Ahmad melakukan solat Zohor dan Asar dalam waktu Zohor. Apakah jenis jamak yang dilakukan oleh Ahmad?
+A. Jamak Takhir  
+B. Jamak Taqdim  
+C. Jamak Qasar  
+D. Jamak Tamam  
+<details>
+  <summary>Klik untuk lihat jawapan</summary>
+  
+  **Jawapan:** B. Jamak Taqdim
+  
+  *Penjelasan:* Jamak Taqdim ialah menghimpunkan dua solat fardu ke dalam waktu solat yang pertama.
+</details>
+
+### 5. Manakah antara berikut merupakan urutan keutamaan kedudukan solat bagi orang yang sakit?
+A. Berdiri, Duduk, Mengiring, Menelentang, Isyarat Mata  
+B. Berdiri, Menelentang, Duduk, Mengiring  
+C. Duduk, Menelentang, Isyarat Mata  
+D. Berdiri, Duduk, Menelentang, Mengiring  
+<details>
+  <summary>Klik untuk lihat jawapan</summary>
+  
+  **Jawapan:** A. Berdiri, Duduk, Mengiring, Menelentang, Isyarat Mata
+</details>
+
+### 6. Bagaimanakah cara solat bagi orang yang tidak mampu duduk atau mengiring?
+<details>
+  <summary>Klik untuk lihat jawapan</summary>
+  
+  **Jawapan:** Secara menelentang dengan kaki menghadap kiblat.
+  
+  *Penjelasan:* Pesakit perlu meletakkan bantal di bawah kepalanya supaya mukanya menghadap ke arah kiblat.
+</details>
+
+### 7. Solat Maghrib dan Isyak boleh dihimpunkan. Adakah rakaat solat Maghrib boleh dipendekkan menjadi 2 rakaat?
+A. Boleh  
+B. Tidak Boleh  
+<details>
+  <summary>Klik untuk lihat jawapan</summary>
+  
+  **Jawapan:** B. Tidak Boleh
+  
+  *Penjelasan:* Solat Maghrib (3 rakaat) dan Subuh (2 rakaat) tidak boleh dipendekkan (qasar).
+</details>
+
+### 8. Apakah syarat utama yang membolehkan seseorang itu mendapat rukhsah ketika bermusafir?
+<details>
+  <summary>Klik untuk lihat jawapan</summary>
+  
+  **Jawapan:** Perjalanan mestilah bertujuan baik (bukan untuk maksiat).
+</details>
+
+### 9. Nyatakan satu hikmah Allah SWT memberikan rukhsah kepada hamba-Nya.
+<details>
+  <summary>Klik untuk lihat jawapan</summary>
+  
+  **Jawapan:** (Mana-mana satu):
+  1. Menunjukkan kasih sayang Allah kepada manusia.
+  2. Memastikan ibadat solat dapat dilaksanakan dalam apa jua keadaan.
+  3. Mengelakkan kesempitan dan kesulitan kepada umat Islam.
+</details>
+
+### 10. Jika seorang musafir berniat untuk tinggal di sesuatu tempat melebihi ______ hari (tidak termasuk hari perjalanan), dia tidak lagi boleh melakukan solat jamak dan qasar.
+<details>
+  <summary>Klik untuk lihat jawapan</summary>
+  
+  **Jawapan:** 3 hari.
+</details>
+
+---
+*Disediakan untuk kegunaan pembelajaran Pendidikan Islam Tingkatan 2.*
+```eof
+
+Fail Markdown di atas sudah siap untuk anda muat naik ke GitHub. Anda boleh menamakannya sebagai `README.md` dalam satu folder khas, atau sebagai fail berasingan. Format `<details>` tersebut akan secara automatik menghasilkan butang "dropdown" yang kemas apabila dilihat melalui pelayar web GitHub.
+
+**Cadangan seterusnya:**
+*   Anda boleh menambah gambar rajah cara solat orang sakit menggunakan sintaks imej Markdown `![Alt text](url_gambar)`.
+*   Anda juga boleh membina fail `index.html` jika mahu menjadikan kuiz ini lebih interaktif menggunakan JavaScript.
+
